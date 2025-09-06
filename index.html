@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fynally - Your Life Companion Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Fynally</h2>
+                <span>Your Life Companion</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#student" class="nav-link">Student Resources</a></li>
+                <li><a href="#learning" class="nav-link">Learning</a></li>
+                <li><a href="#internship" class="nav-link">Internships</a></li>
+                <li><a href="#employment" class="nav-link">Employment</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Welcome to <span class="highlight">Fynally</span></h1>
+                <p>Your journey from student to professional starts here. We guide you through every step of your career transformation.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('student')">Start Your Journey</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('learning')">Explore Learning</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="journey-visualization">
+                    <div class="step-card" data-step="1">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Student</span>
+                    </div>
+                    <div class="arrow">→</div>
+                    <div class="step-card" data-step="2">
+                        <i class="fas fa-book-open"></i>
+                        <span>Learning</span>
+                    </div>
+                    <div class="arrow">→</div>
+                    <div class="step-card" data-step="3">
+                        <i class="fas fa-user-tie"></i>
+                        <span>Intern</span>
+                    </div>
+                    <div class="arrow">→</div>
+                    <div class="step-card" data-step="4">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Employee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Resources Section -->
+    <section id="student" class="section student-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Student Resources</h2>
+                <p>Everything you need to excel in your academic journey</p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="card-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Study Materials</h3>
+                    <p>Access comprehensive study guides, textbooks, and academic resources tailored to your field of study.</p>
+                    <button class="btn btn-outline">Explore Resources</button>
+                </div>
+                <div class="resource-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Study Groups</h3>
+                    <p>Connect with fellow students, form study groups, and collaborate on projects and assignments.</p>
+                    <button class="btn btn-outline">Join Groups</button>
+                </div>
+                <div class="resource-card">
+                    <div class="card-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Academic Planning</h3>
+                    <p>Plan your semester, track assignments, and manage your academic schedule effectively.</p>
+                    <button class="btn btn-outline">Start Planning</button>
+                </div>
+                <div class="resource-card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Career Guidance</h3>
+                    <p>Get personalized career advice and guidance to make informed decisions about your future.</p>
+                    <button class="btn btn-outline">Get Guidance</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Section -->
+    <section id="learning" class="section learning-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Learning & Skill Development</h2>
+                <p>Develop the skills that matter in today's competitive job market</p>
+            </div>
+            <div class="learning-content">
+                <div class="learning-categories">
+                    <div class="category-card active" data-category="technical">
+                        <i class="fas fa-code"></i>
+                        <h3>Technical Skills</h3>
+                        <p>Programming, web development, data science, and more</p>
+                    </div>
+                    <div class="category-card" data-category="soft">
+                        <i class="fas fa-comments"></i>
+                        <h3>Soft Skills</h3>
+                        <p>Communication, leadership, teamwork, and problem-solving</p>
+                    </div>
+                    <div class="category-card" data-category="industry">
+                        <i class="fas fa-industry"></i>
+                        <h3>Industry Knowledge</h3>
+                        <p>Stay updated with industry trends and best practices</p>
+                    </div>
+                </div>
+                <div class="courses-showcase">
+                    <div class="course-track technical-track active">
+                        <div class="course-item">
+                            <div class="course-header">
+                                <h4>Full Stack Web Development</h4>
+                                <span class="difficulty">Intermediate</span>
+                            </div>
+                            <p>Master HTML, CSS, JavaScript, React, Node.js, and databases</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 12 weeks</span>
+                                <span><i class="fas fa-star"></i> 4.8/5</span>
+                            </div>
+                        </div>
+                        <div class="course-item">
+                            <div class="course-header">
+                                <h4>Data Science & Analytics</h4>
+                                <span class="difficulty">Advanced</span>
+                            </div>
+                            <p>Python, machine learning, statistics, and data visualization</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 16 weeks</span>
+                                <span><i class="fas fa-star"></i> 4.9/5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section id="internship" class="section internship-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Internship Opportunities</h2>
+                <p>Bridge the gap between learning and professional experience</p>
+            </div>
+            <div class="internship-content">
+                <div class="internship-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Partner Companies</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2,000+</div>
+                        <div class="stat-label">Active Internships</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">85%</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                </div>
+                <div class="internship-features">
+                    <div class="feature-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h3>Smart Matching</h3>
+                            <p>Our AI-powered system matches you with internships that align with your skills and career goals.</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h3>Industry Partnerships</h3>
+                            <p>Direct connections with leading companies across various industries for exclusive opportunities.</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Performance Tracking</h3>
+                            <p>Monitor your progress and receive feedback to improve your professional development.</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <h3>Certification</h3>
+                            <p>Earn industry-recognized certificates and build a strong professional portfolio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Employment Section -->
+    <section id="employment" class="section employment-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Employment & Career Growth</h2>
+                <p>Launch your career and achieve your professional aspirations</p>
+            </div>
+            <div class="employment-content">
+                <div class="career-path">
+                    <div class="path-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Profile Building</h3>
+                            <p>Create a comprehensive professional profile showcasing your skills and achievements</p>
+                        </div>
+                    </div>
+                    <div class="path-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Job Matching</h3>
+                            <p>Get matched with job opportunities that fit your profile and career aspirations</p>
+                        </div>
+                    </div>
+                    <div class="path-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Interview Prep</h3>
+                            <p>Receive personalized interview coaching and preparation resources</p>
+                        </div>
+                    </div>
+                    <div class="path-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Career Growth</h3>
+                            <p>Continue learning and advancing in your chosen career path</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="job-categories">
+                    <h3>Popular Job Categories</h3>
+                    <div class="category-grid">
+                        <div class="job-category">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Software Development</span>
+                        </div>
+                        <div class="job-category">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Data Analysis</span>
+                        </div>
+                        <div class="job-category">
+                            <i class="fas fa-paint-brush"></i>
+                            <span>UI/UX Design</span>
+                        </div>
+                        <div class="job-category">
+                            <i class="fas fa-bullhorn"></i>
+                            <span>Digital Marketing</span>
+                        </div>
+                        <div class="job-category">
+                            <i class="fas fa-coins"></i>
+                            <span>Finance</span>
+                        </div>
+                        <div class="job-category">
+                            <i class="fas fa-users"></i>
+                            <span>Human Resources</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Fynally</h3>
+                    <p>Your trusted companion from student life to professional success. We're here to guide every step of your journey.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#student">Student Resources</a></li>
+                        <li><a href="#learning">Learning</a></li>
+                        <li><a href="#internship">Internships</a></li>
+                        <li><a href="#employment">Employment</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fynally. All rights reserved. Empowering your journey to success.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
